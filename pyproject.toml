@@ -20,6 +20,9 @@ dependencies = [
     "ucimlrepo>=0.0.7",
     "utils>=1.0.2",
     "yfinance>=0.2.65",
+    "numba>=0.57.0",
+    "shap>=0.49.1",
+    "matplotlib>=3.10.9",
 ]
 
 [dependency-groups]
